@@ -1057,7 +1057,7 @@ html, body {
         <section id="tab-generate" class="tab-panel active">
 
             <!-- Tutorial Banner -->
-            <a href="https://www.youtube.com/@error_official_10" target="_blank" class="tutorial-banner">
+            <a href="https://www.youtube.com/watch?v=gVdjVoFBy2w" target="_blank" class="tutorial-banner">
                 <i class="fab fa-youtube yt-icon"></i>
                 <div style="flex:1; text-align:left;">
                     <div style="font-size:11px; font-weight:700; color:#fff; letter-spacing:0.5px; text-transform:uppercase;">Watch Tutorial</div>
